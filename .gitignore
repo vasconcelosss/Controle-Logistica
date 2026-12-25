@@ -1,0 +1,38 @@
+# Dependências e arquivos gerados
+node_modules/
+.previa/
+previa/
+# dist/ vai para o Git de propósito: os atalhos de abrir usam a versão já montada.
+# Depois de mudar algo em web/ ou shared/, rode "npm run build" antes do commit.
+
+# Senhas e chaves
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Dados do sistema
+dados/
+dados-*/
+*.sqlite
+*.db
+
+# Planilhas, notas, vídeos e pacotes: podem ter dados do clube
+*.xlsx
+*.xls
+*.csv
+*.pdf
+*.zip
+*.mp4
+*.eml
+*.msg
+
+# Sistema e editores
+*.log
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+supabase/.temp/
+supabase/.branches/

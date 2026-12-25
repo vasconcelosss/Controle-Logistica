@@ -1,0 +1,8 @@
+node_modules
+dist
+.previa
+previa
+dados
+dados-demo
+.env
+.git
