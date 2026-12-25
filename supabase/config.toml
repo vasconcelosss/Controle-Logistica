@@ -1,0 +1,3 @@
+# A função confere a própria chave (CHAVE_AGENDAMENTO) em cada chamada.
+[functions.sincronizar]
+verify_jwt = false
